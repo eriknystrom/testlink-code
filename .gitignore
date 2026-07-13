@@ -3,6 +3,8 @@
 logs/
 config_db.inc.php
 /custom_config.inc.php
+testlink.env
+.venv/
 **/._*
 upload_area/**
 .env
